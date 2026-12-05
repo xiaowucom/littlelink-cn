@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html class="theme-auto" lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小吾 · 链接主页</title>
+  <link rel="icon" type="image/svg+xml" href="images/avatar.svg">
+  <meta name="description" content="小吾的个人链接主页：网站、博客、社交账号，一个页面全找到。">
+  <link rel="canonical" href="https://xiaowu.live">
+  <meta name="author" content="小吾">
+  <meta name="theme-color" content="#F7F7F4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131313" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="小吾 · 链接主页">
+  <meta property="og:description" content="小吾的个人链接主页：网站、博客、社交账号，一个页面全找到。">
+  <meta property="og:image" content="images/avatar.svg">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/brands.css">
+</head>
+<body>
+  <div class="container">
+    <main>
+      <img class="avatar" src="images/avatar.svg" alt="小吾的头像" width="96" height="96" fetchpriority="high">
+      <h1>小吾</h1>
+      <p class="bio">记录平凡日子里的小确幸，普通日子也要好好过。</p>
+      <p class="meta"><span id="link-count">共 12 个链接</span><span class="dot">·</span><span>持续更新中</span></p>
+
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 1 0 4.6 13.4l4.2 4.2a1 1 0 0 0 1.4-1.4l-4.2-4.2A7.5 7.5 0 0 0 10.5 3Zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Z" fill="currentColor"/></svg>
+        <input id="search" type="search" placeholder="搜索链接，比如：博客、视频、邮箱…" aria-label="搜索链接" autocomplete="off">
+        <button id="search-clear" type="button" aria-label="清空搜索" hidden>×</button>
+      </div>
+
+      <section class="contact-card" aria-label="联系方式">
+        <h2>联系方式</h2>
+        <div class="contact-row">
+          <span class="contact-label">QQ</span>
+          <span class="contact-value">2721263404</span>
+          <button class="copy-btn" type="button" data-copy="2721263404">复制</button>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">微信</span>
+          <span class="contact-value">Muno1314</span>
+          <button class="copy-btn" type="button" data-copy="Muno1314">复制</button>
+        </div>
+        <div class="contact-row">
+          <span class="contact-label">邮箱</span>
+          <span class="contact-value">2721263404@qq.com</span>
+          <button class="copy-btn" type="button" data-copy="2721263404@qq.com">复制</button>
+        </div>
+      </section>
+
+      <nav class="link-list" aria-label="链接列表" id="link-list">
+        <a class="link-btn" href="https://xiaowu.live" target="_blank" rel="noopener" data-search="个人网站 官网 主页 xiaowu live homepage website">
+          <span class="chip chip-home"><img class="icon" src="images/icons/generic-homepage.svg" alt=""></span>
+          <span class="link-text"><span class="link-title">个人网站</span><span class="link-sub">xiaowu.live</span></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="link-btn" href="https://xiaowu.live/earnings" target="_blank" rel="noopener" data-search="赚钱统计 收益 悬赏 提交 earnings">
+          <span class="chip chip-chart"><img class="icon" src="images/icons/chart.svg" alt=""></span>
+          <span class="link-text"><span class="link-title">赚钱统计</span><span class="link-sub">悬赏提交与收益统计</span></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="link-btn" href="https://github.com/xiaowucom" target="_blank" rel="noopener" data-search="github 开源 代码 项目 代码仓库">
+          <span class="chip chip-github"><img class="icon" src="images/icons/github.svg" alt=""></span>
+          <span class="link-text"><span class="link-title">GitHub</span><span class="link-sub">开源项目 · xiaowucom</span></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="link-btn is-placeholder" href="#" data-search="抖音 短视频 视频 douyin tiktok" data-todo="抖音暂未开通">
+          <span class="chip chip-tiktok"><img class="icon" src="images/icons/tiktok.svg" alt=""></span>
+          <span class="link-text"><span class="link-title">抖音</span><span class="link-sub">抖音号 69695186999</span></span>
+          <span class="tag-todo">待开通</span>
+        </a>
+        <a class="link-btn is-placeholder" href="#" data-search="哔哩哔哩 b站 视频 投稿 bilibili" data-todo="哔哩哔哩暂未开通">
+          <span class="chip chip-bilibili"><img class="icon" src="images/icons/bilibili.svg" alt=""></span>
+          <span class="link-text"><span class="link-title">哔哩哔哩</span><span class="link-sub">待开通</span></span>
+          <span class="tag-todo">待开通</span>
+        </a>
+        <a class="link-btn is-placeholder" href="#" data-search="微信公众号 公众号 文章 吾站智能 wechat" data-todo="微信搜索公众号：吾站智能">
+          <span class="chip chip-wechat"><img class="icon" src="images/icons/wechat.svg" alt=""></span>
+          <span class="link-text"><span class="link-title">微信公众号</span><span class="link-sub">微信搜索：吾站智能</span></span>
+          <span class="tag-todo">待开通</span>
+        </a>
+        <a class="link-btn is-placeholder" href="#" data-search="x 推特 twitter 动态 分享" data-todo="X 暂未开通">
+          <span class="chip chip-x"><img class="icon" src="images/icons/x.svg" alt=""></span>
+          <span class="link-text"><span class="link-title">X</span><span class="link-sub">待开通</span></span>
+          <span class="tag-todo">待开通</span>
+        </a>
+        <a class="link-btn is-placeholder" href="#" data-search="youtube 油管 视频 频道" data-todo="YouTube 暂未开通">
+          <span class="chip chip-youtube"><img class="icon" src="images/icons/youtube.svg" alt=""></span>
+          <span class="link-text"><span class="link-title">YouTube</span><span class="link-sub">待开通</span></span>
+          <span class="tag-todo">待开通</span>
+        </a>
+        <a class="link-btn is-placeholder" href="#" data-search="telegram 电报 频道 群组 tg" data-todo="Telegram 暂未开通">
+          <span class="chip chip-telegram"><img class="icon" src="images/icons/telegram.svg" alt=""></span>
+          <span class="link-text"><span class="link-title">Telegram</span><span class="link-sub">待开通</span></span>
+          <span class="tag-todo">待开通</span>
+        </a>
+        <a class="link-btn is-placeholder" href="#" data-search="spotify 音乐 歌单 歌曲" data-todo="Spotify 暂未开通">
+          <span class="chip chip-spotify"><img class="icon" src="images/icons/spotify.svg" alt=""></span>
+          <span class="link-text"><span class="link-title">Spotify</span><span class="link-sub">待开通</span></span>
+          <span class="tag-todo">待开通</span>
+        </a>
+        <a class="link-btn is-placeholder" href="#" data-search="notion 笔记 文档 公开笔记" data-todo="Notion 暂未开通">
+          <span class="chip chip-notion"><img class="icon" src="images/icons/notion.svg" alt=""></span>
+          <span class="link-text"><span class="link-title">Notion</span><span class="link-sub">待开通</span></span>
+          <span class="tag-todo">待开通</span>
+        </a>
+        <a class="link-btn" href="mailto:2721263404@qq.com" data-search="联系邮箱 邮件 写信 email mail qq">
+          <span class="chip chip-email"><img class="icon" src="images/icons/generic-email.svg" alt=""></span>
+          <span class="link-text"><span class="link-title">联系邮箱</span><span class="link-sub">2721263404@qq.com</span></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+      </nav>
+
+      <p class="empty-state" id="empty-state" hidden>没有找到相关链接，换个关键词试试。</p>
+    </main>
+
+    <footer>
+      <p>© 2026 小吾 · xiaowu.live</p>
+      <p><a href="privacy.html">隐私说明</a><span class="dot">·</span><span>本页不收集任何个人信息</span></p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var toast = document.getElementById('toast');
+      var toastTimer = null;
+      function showToast(text) {
+        toast.textContent = text;
+        toast.classList.add('show');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+      }
+
+      /* 搜索筛选 */
+      var input = document.getElementById('search');
+      var clearBtn = document.getElementById('search-clear');
+      var links = Array.prototype.slice.call(document.querySelectorAll('#link-list .link-btn'));
+      var count = document.getElementById('link-count');
+      var empty = document.getElementById('empty-state');
+      function filter() {
+        var q = input.value.trim().toLowerCase();
+        var shown = 0;
+        links.forEach(function (a) {
+          var hit = !q || (a.getAttribute('data-search') + ' ' + a.textContent).toLowerCase().indexOf(q) !== -1;
+          a.style.display = hit ? '' : 'none';
+          if (hit) shown++;
+        });
+        count.textContent = q ? ('找到 ' + shown + ' 个链接') : ('共 ' + links.length + ' 个链接');
+        empty.hidden = shown !== 0;
+        clearBtn.hidden = !q;
+      }
+      input.addEventListener('input', filter);
+      clearBtn.addEventListener('click', function () { input.value = ''; filter(); input.focus(); });
+
+      /* 占位链接：不跳转，只提示 */
+      links.forEach(function (a) {
+        if (a.classList.contains('is-placeholder')) {
+          a.addEventListener('click', function (e) {
+            e.preventDefault();
+            showToast(a.getAttribute('data-todo') || '该链接暂未开通');
+          });
+        }
+      });
+
+      /* 复制联系方式：剪贴板 API 在部分环境下会一直不返回，加超时兜底 */
+      function copyText(text, done) {
+        var settled = false;
+        function finish() { if (!settled) { settled = true; done(); } }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          try {
+            var p = navigator.clipboard.writeText(text);
+            if (p && p.then) {
+              p.then(finish).catch(function () { fallbackCopy(text, finish); });
+              setTimeout(function () { if (!settled) fallbackCopy(text, finish); }, 800);
+              return;
+            }
+          } catch (e) {}
+        }
+        fallbackCopy(text, finish);
+      }
+      function fallbackCopy(text, done) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.cssText = 'position:fixed;opacity:0;';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        done();
+      }
+      Array.prototype.slice.call(document.querySelectorAll('.copy-btn')).forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var text = btn.getAttribute('data-copy');
+          copyText(text, function () { showToast('已复制：' + text); });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+/*
+ * LittleLink 中文版 — 图标底色
+ * 每个链接按钮左侧图标块的柔和底色，只做视觉区分，不照搬原版品牌色按钮。
+ */
+
+.chip-home     { --chip-bg: #EAF3EE; }
+.chip-chart    { --chip-bg: #FDF3E7; }
+.chip-blog     { --chip-bg: #EDF1FA; }
+.chip-github   { --chip-bg: #EDEEF0; }
+.chip-tiktok   { --chip-bg: #FDECEF; }
+.chip-bilibili { --chip-bg: #E5F4FB; }
+.chip-wechat   { --chip-bg: #E5F6EE; }
+.chip-x        { --chip-bg: #EDEEF0; }
+.chip-youtube  { --chip-bg: #FDECEA; }
+.chip-telegram { --chip-bg: #E4F2FB; }
+.chip-spotify  { --chip-bg: #E4F6EA; }
+.chip-notion   { --chip-bg: #EDEEF0; }
+.chip-email    { --chip-bg: #F2EFE9; }
+
+@media (prefers-color-scheme: dark) {
+  :root.theme-auto .chip-home,
+  :root.theme-auto .chip-chart,
+  :root.theme-auto .chip-blog,
+  :root.theme-auto .chip-github,
+  :root.theme-auto .chip-tiktok,
+  :root.theme-auto .chip-bilibili,
+  :root.theme-auto .chip-wechat,
+  :root.theme-auto .chip-x,
+  :root.theme-auto .chip-youtube,
+  :root.theme-auto .chip-telegram,
+  :root.theme-auto .chip-spotify,
+  :root.theme-auto .chip-notion,
+  :root.theme-auto .chip-email { --chip-bg: #2A2A2A; }
+}
+
+:root.theme-dark .chip-home,
+:root.theme-dark .chip-chart,
+:root.theme-dark .chip-blog,
+:root.theme-dark .chip-github,
+:root.theme-dark .chip-tiktok,
+:root.theme-dark .chip-bilibili,
+:root.theme-dark .chip-wechat,
+:root.theme-dark .chip-x,
+:root.theme-dark .chip-youtube,
+:root.theme-dark .chip-telegram,
+:root.theme-dark .chip-spotify,
+:root.theme-dark .chip-notion,
+:root.theme-dark .chip-email { --chip-bg: #2A2A2A; }
